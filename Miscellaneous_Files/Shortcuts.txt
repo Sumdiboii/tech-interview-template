@@ -1,0 +1,28 @@
+
+Quick Open / Go to File: Ctrl + P
+
+Go to Symbol: Ctrl + Shift + O
+
+Go to Line: Ctrl + G
+
+Go Back / Forward: Alt + Left Arrow / Alt + Right Arrow
+
+Multi-Cursor Selection: Alt + Click
+
+Select Next Matching Occurrence: Ctrl + D
+
+Move Line Up/Down: Alt + Up / Alt + Down
+
+Copy Line Up/Down: Shift + Alt + Down
+
+Delete Line: Ctrl + Shift + K
+
+Toggle Terminal: Ctrl + ~
+
+Split the current terminal: Ctrl + Shift + 5
+
+Split Editor: Ctrl + \
+
+Command Palette: Ctrl + Shift + P
+
+Zen Mode: Ctrl + K then Z

@@ -1,0 +1,18 @@
+---------------------Command Shortcuts for Quick Use---------------------
+
+C++ : 
+cd Code_Files; g++ interview.cpp -o solution; Get-Content input.txt | .\solution
+
+-------------------------------------------------------------------------
+
+Python :
+cd Code_Files
+Get-Content input.txt | python interview.py
+
+-------------------------------------------------------------------------
+
+JavaScript :
+cd Code_Files
+Get-Content input.txt | node interview.js
+
+-------------------------------------------------------------------------
